@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "17.36.1"
+  version: "17.37.1"
 
 package:
   name: please
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/thought-machine/please/archive/v${{ version }}.tar.gz
-  sha256: 114275e973fce760b6b4f814ed5c505a7cd982921bb3c7227572fbfcf85d5613
+  sha256: 051a2cecf1d267cdb376b8d696e11fda73fa4bb2f46c4788f221ada98a68b003
 
 build:
   number: 0
